@@ -11,8 +11,8 @@ st.write("Fill in the details below to predict the placement status.")
 # 1. Load the combined file (which contains the Scaler and Model)
 try:
     with open("model_and_preprocessors.pkl", "rb") as file:
-        data = pickle.load(file)
-
+ 
+        model = data['model']
         scaler = data['scaler']
 except FileNotFoundError:
     st.error("Error: 'model_and_preprocessors.pkl' not found.")
